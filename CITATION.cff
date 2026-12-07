@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to https://spacebly.com/price-index."
+title: "spacebly UK Flexible Office Price Index"
+type: dataset
+version: "2026-12"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24950495"
+url: "https://spacebly.com/price-index"
+repository-code: "https://github.com/Spacebly/uk-flexible-office-price-index"
+license: CC-BY-4.0
+abstract: "Monthly asking rates per desk for flexible office space in UK cities and London areas, built from prices operators publish on spacebly. One observation per suite, values outside GBP 50 to 5,000 removed, 25th, 50th and 75th percentiles by city, snapshot frozen on the 1st of each month."
+keywords:
+  - flexible office space
+  - coworking
+  - serviced offices
+  - office rents
+  - price index
+  - London
+  - United Kingdom
+  - open data
+authors:
+  - family-names: Sarkar
+    given-names: Saiki
+    affiliation: "Seek Re Tech Ltd (spacebly)"
+  - family-names: Dudley
+    given-names: Peter
+    affiliation: "Seek Re Tech Ltd (spacebly)"
+  - family-names: Dudley
+    given-names: Lizzy
+    affiliation: "Seek Re Tech Ltd (spacebly)"
+preferred-citation:
+  type: report
+  title: "Asking rates for flexible office desks in UK cities, December 2026: method, results and dataset"
+  doi: "10.5281/zenodo.24950495"
+  year: 2026
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Sarkar
+      given-names: Saiki
+    - family-names: Dudley
+      given-names: Peter
+    - family-names: Dudley
+      given-names: Lizzy

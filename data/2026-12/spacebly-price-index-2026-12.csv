@@ -1,0 +1,59 @@
+# Free to use under CC BY 4.0. Please credit 'spacebly Flexible Office Price Index' with a link to spacebly.com/price-index.
+period,city,buildings,quoted_rates,desks,confidence,published,p25_gbp,median_gbp,p75_gbp,min_gbp,max_gbp,segment
+2026-12,UK (national),670,3022,3022,robust,true,250,419,650,,,all
+2026-12,London,582,2705,2705,robust,true,263,450,676,50,2840,all
+2026-12,London,219,664,664,robust,true,273,442,596,100,2200,team:1-5
+2026-12,London,179,743,743,robust,true,240,393,579,77,2076,team:6-10
+2026-12,London,248,676,676,robust,true,250,475,775,76,2433,team:11-25
+2026-12,London,158,285,285,robust,true,383,650,933,59,2499,team:26-50
+2026-12,London,74,114,114,robust,true,494,860,1071,52,2840,team:50+
+2026-12,London,51,219,219,robust,true,380,494,712,85,1422,area:shoreditch
+2026-12,London,42,154,154,robust,true,404,500,740,70,1215,area:southbank
+2026-12,London,28,85,85,indicative,true,725,890,1044,150,1656,area:soho
+2026-12,London,14,82,82,indicative,true,252,281,841,110,1923,area:kings-cross
+2026-12,London,7,70,70,insufficient,false,,,,77,1053,area:canary-wharf
+2026-12,London,7,70,70,insufficient,false,,,,289,1000,area:paddington
+2026-12,London,25,60,60,indicative,true,702,987,1254,110,2000,area:fitzrovia
+2026-12,London,25,40,40,indicative,true,812,1275,1793,195,2840,area:mayfair
+2026-12,London,4,19,19,insufficient,false,,,,92,375,area:stratford
+2026-12,London,1,1,1,insufficient,false,,,,1297,1297,area:victoria
+2026-12,Manchester,21,111,111,indicative,true,225,250,378,95,861,all
+2026-12,Manchester,9,31,31,insufficient,false,,,,125,427,team:1-5
+2026-12,Manchester,7,31,31,insufficient,false,,,,225,861,team:6-10
+2026-12,Manchester,5,19,19,insufficient,false,,,,305,484,team:11-25
+2026-12,Manchester,3,6,6,insufficient,false,,,,377,767,team:26-50
+2026-12,Manchester,7,52,52,insufficient,false,,,,175,861,area:st-peters-square
+2026-12,Manchester,2,21,21,insufficient,false,,,,175,418,area:spinningfields
+2026-12,Manchester,4,18,18,insufficient,false,,,,200,435,area:noma
+2026-12,Bristol,16,45,45,indicative,true,220,280,336,60,1100,all
+2026-12,Bristol,3,6,6,insufficient,false,,,,295,395,team:1-5
+2026-12,Bristol,1,11,11,insufficient,false,,,,272,364,team:6-10
+2026-12,Bristol,1,3,3,insufficient,false,,,,286,340,team:11-25
+2026-12,Bristol,1,1,1,insufficient,false,,,,302,302,team:26-50
+2026-12,Bristol,9,32,32,insufficient,false,,,,60,395,area:temple-quarter
+2026-12,Birmingham,10,36,36,indicative,true,349,390,420,99,454,all
+2026-12,Birmingham,4,7,7,insufficient,false,,,,350,450,team:1-5
+2026-12,Birmingham,5,13,13,insufficient,false,,,,312,450,team:6-10
+2026-12,Birmingham,4,8,8,insufficient,false,,,,332,454,team:11-25
+2026-12,Birmingham,1,2,2,insufficient,false,,,,450,450,team:26-50
+2026-12,Birmingham,1,1,1,insufficient,false,,,,420,420,team:50+
+2026-12,Birmingham,3,17,17,insufficient,false,,,,99,390,area:colmore-row
+2026-12,Birmingham,1,5,5,insufficient,false,,,,312,454,area:snow-hill
+2026-12,Birmingham,1,1,1,insufficient,false,,,,150,150,area:digbeth
+
+# London areas
+area,postcode,slug,median_gbp,p25_gbp,p75_gbp,buildings,period
+Clerkenwell & Farringdon,EC1,ec1-clerkenwell-farringdon,551,456,668,50,2026-12
+Liverpool Street & Moorgate,EC2,ec2-liverpool-street-moorgate,655,560,740,46,2026-12
+Southwark & London Bridge,SE1,se1-southwark-london-bridge,500,404,740,42,2026-12
+Aldgate & Bank,EC3,ec3-aldgate-bank,647,529,784,31,2026-12
+Westminster & Victoria,SW1,sw1-westminster-victoria,723,518,947,29,2026-12
+Soho & Regent Street,W1,w1-soho-regent-street,890,725,1044,28,2026-12
+Mayfair,W1,w1-mayfair,1275,812,1793,25,2026-12
+Fitzrovia,W1,w1-fitzrovia,987,702,1254,25,2026-12
+St Paul's & Fleet Street,EC4,ec4-st-pauls-fleet-street,623,485,759,22,2026-12
+Whitechapel & Spitalfields,E1,e1-whitechapel-spitalfields,450,295,643,21,2026-12
+Bloomsbury & Holborn,WC1,wc1-bloomsbury-holborn,490,409,693,17,2026-12
+Islington & Hoxton,N1,n1-islington-hoxton,281,252,841,14,2026-12
+Covent Garden & Strand,WC2,wc2-covent-garden-strand,587,541,761,14,2026-12
+Camden & Euston,NW1,nw1-camden-euston,495,384,859,13,2026-12

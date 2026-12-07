@@ -1,0 +1,4 @@
+e95382e57d227439e636f334051efa133484a6942e90a98fb5851498d5fb9318  data/2026-12/spacebly-price-index-2026-12.csv
+1da211283c529de75d5d4f86acc51aaf2dfdcbe91611feb0ab0d9dde6a5e75d9  data/2026-12/spacebly-price-index-2026-12.json
+16aee1c18782f0102586576823ad62ff4d61fe2ea9a5bd14794bdd3e57cc5454  data/series/spacebly-price-index-series.csv
+1f1f373df7088a3611abf6ad63e7ba21f83b096d4d5f8860a232dbdacd036c1f  paper/spacebly-price-index-2026-12-paper.pdf

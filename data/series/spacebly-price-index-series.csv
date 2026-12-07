@@ -1,0 +1,12 @@
+# Free to use under CC BY 4.0. Credit: spacebly UK Flexible Office Price Index, https://spacebly.com/price-index. Values as published on each frozen monthly page, read 7 Dec 2026.
+period,scope,p25_gbp,median_gbp,p75_gbp,buildings,quoted_rates,source_url
+2026-08,UK (national),350,525,758,832,6496,https://spacebly.com/price-index/2026-08
+2026-09,UK (national),350,525,758,832,6496,https://spacebly.com/price-index/2026-09
+2026-10,UK (national),350,526,762,825,6455,https://spacebly.com/price-index/2026-10
+2026-11,UK (national),315,509,782,918,3667,https://spacebly.com/price-index/2026-11
+2026-12,UK (national),250,419,650,670,3022,https://spacebly.com/price-index/2026-12
+2026-08,London,386,585,804,755,,https://spacebly.com/price-index/2026-08
+2026-09,London,385,585,804,755,,https://spacebly.com/price-index/2026-09
+2026-10,London,385,586,807,749,,https://spacebly.com/price-index/2026-10
+2026-11,London,343,565,821,851,,https://spacebly.com/price-index/2026-11
+2026-12,London,263,450,676,582,2705,https://spacebly.com/price-index/2026-12
