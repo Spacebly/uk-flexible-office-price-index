@@ -5,6 +5,7 @@ What a desk in flexible office space is quoted at each month, city by city, acro
 **Latest month:** December 2026 (snapshot captured 1 December 2026)
 **Live index:** https://spacebly.com/price-index
 **Paper and dataset on Zenodo:** https://doi.org/10.5281/zenodo.24950495
+**Also on Kaggle:** https://www.kaggle.com/datasets/ytosko/uk-flexible-office-price-index-spacebly
 
 ## December 2026 at a glance
 
