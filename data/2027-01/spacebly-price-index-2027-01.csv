@@ -1,0 +1,59 @@
+# Free to use under CC BY 4.0. Please credit 'spacebly Flexible Office Price Index' with a link to spacebly.com/price-index.
+period,city,buildings,quoted_rates,desks,confidence,published,p25_gbp,median_gbp,p75_gbp,min_gbp,max_gbp,segment
+2027-01,UK (national),729,3277,3277,robust,true,264,432,676,,,all
+2027-01,London,627,2870,2870,robust,true,275,467,720,50,2840,all
+2027-01,London,232,726,726,robust,true,283,431,608,67,2200,team:1-5
+2027-01,London,197,767,767,robust,true,248,395,610,93,2076,team:6-10
+2027-01,London,275,724,724,robust,true,265,500,800,76,2618,team:11-25
+2027-01,London,183,318,318,robust,true,417,706,991,59,2499,team:26-50
+2027-01,London,78,117,117,robust,true,538,872,1143,52,2840,team:50+
+2027-01,London,52,223,223,robust,true,408,500,745,85,1542,area:shoreditch
+2027-01,London,42,151,151,robust,true,349,478,738,70,1215,area:southbank
+2027-01,London,30,90,90,indicative,true,731,884,1072,150,1737,area:soho
+2027-01,London,17,87,87,indicative,true,254,289,875,110,1923,area:kings-cross
+2027-01,London,30,74,74,indicative,true,684,932,1231,110,2000,area:fitzrovia
+2027-01,London,27,60,60,indicative,true,650,949,1768,195,2840,area:mayfair
+2027-01,London,5,52,52,insufficient,false,,,,67,1053,area:canary-wharf
+2027-01,London,6,36,36,insufficient,false,,,,289,1000,area:paddington
+2027-01,London,4,22,22,insufficient,false,,,,97,375,area:stratford
+2027-01,London,1,1,1,insufficient,false,,,,1297,1297,area:victoria
+2027-01,Manchester,24,141,141,indicative,true,225,331,458,95,861,all
+2027-01,Manchester,11,49,49,indicative,true,225,309,511,125,690,team:1-5
+2027-01,Manchester,10,36,36,indicative,true,225,381,530,225,861,team:6-10
+2027-01,Manchester,8,25,25,insufficient,false,,,,305,609,team:11-25
+2027-01,Manchester,4,7,7,insufficient,false,,,,377,767,team:26-50
+2027-01,Manchester,8,56,56,insufficient,false,,,,175,861,area:st-peters-square
+2027-01,Manchester,4,42,42,insufficient,false,,,,175,690,area:spinningfields
+2027-01,Manchester,4,21,21,insufficient,false,,,,200,458,area:noma
+2027-01,Birmingham,13,65,65,indicative,true,355,390,420,99,625,all
+2027-01,Birmingham,8,18,18,insufficient,false,,,,287,450,team:1-5
+2027-01,Birmingham,7,24,24,insufficient,false,,,,312,450,team:6-10
+2027-01,Birmingham,6,14,14,insufficient,false,,,,332,625,team:11-25
+2027-01,Birmingham,3,4,4,insufficient,false,,,,385,456,team:26-50
+2027-01,Birmingham,4,18,18,insufficient,false,,,,99,625,area:colmore-row
+2027-01,Birmingham,1,7,7,insufficient,false,,,,287,425,area:snow-hill
+2027-01,Birmingham,1,1,1,insufficient,false,,,,150,150,area:digbeth
+2027-01,Bristol,18,50,50,indicative,true,205,278,339,60,1100,all
+2027-01,Bristol,4,8,8,insufficient,false,,,,295,666,team:1-5
+2027-01,Bristol,2,13,13,insufficient,false,,,,170,364,team:6-10
+2027-01,Bristol,2,4,4,insufficient,false,,,,219,340,team:11-25
+2027-01,Bristol,1,1,1,insufficient,false,,,,302,302,team:26-50
+2027-01,Bristol,10,34,34,indicative,true,253,299,342,60,666,area:temple-quarter
+
+# London areas
+area,postcode,slug,median_gbp,p25_gbp,p75_gbp,buildings,period
+Liverpool Street & Moorgate,EC2,ec2-liverpool-street-moorgate,670,565,810,56,2027-01
+Clerkenwell & Farringdon,EC1,ec1-clerkenwell-farringdon,556,469,676,55,2027-01
+Southwark & London Bridge,SE1,se1-southwark-london-bridge,478,349,738,42,2027-01
+Aldgate & Bank,EC3,ec3-aldgate-bank,750,561,915,36,2027-01
+Westminster & Victoria,SW1,sw1-westminster-victoria,580,412,875,34,2027-01
+Fitzrovia,W1,w1-fitzrovia,932,684,1231,30,2027-01
+Soho & Regent Street,W1,w1-soho-regent-street,884,731,1072,30,2027-01
+Mayfair,W1,w1-mayfair,949,650,1768,27,2027-01
+St Paul's & Fleet Street,EC4,ec4-st-pauls-fleet-street,625,472,771,23,2027-01
+Bloomsbury & Holborn,WC1,wc1-bloomsbury-holborn,586,356,753,22,2027-01
+Covent Garden & Strand,WC2,wc2-covent-garden-strand,565,481,755,20,2027-01
+Whitechapel & Spitalfields,E1,e1-whitechapel-spitalfields,519,394,700,20,2027-01
+Islington & Hoxton,N1,n1-islington-hoxton,289,254,875,17,2027-01
+Camden & Euston,NW1,nw1-camden-euston,495,379,871,13,2027-01
+Marylebone,W1,w1-marylebone,760,594,917,12,2027-01
